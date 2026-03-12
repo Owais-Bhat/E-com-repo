@@ -44,10 +44,8 @@ There are a few things I haven't fully implemented yet:
 
 If I were to expand this further, here is what I would tackle next:
 
-- **State Persistence**: I'd hook up `AsyncStorage` (or `zustand`'s persist middleware) so you don't lose your cart items when you close the app.
+- **State Persistence**: I'd hook up `AsyncStorage` so you don't lose your cart items when you close the app.
 - **Pagination and Infinite Scrolling**: Right now I fetch a chunk of products at once, but adding a neat load-on-scroll feature would improve performance significantly.
-- **Advanced State Management**: As soon as I start adding things like User Accounts or an Order History, I'll probably migrate from Context to Zustand or Redux Toolkit.
-- **Testing**: I plan to write some unit tests with Jest for models and services, and perhaps component tests with React Native Testing Library.
-- **Animations**: Adding proper layout animations specifically for when an item is added or swiped from the cart would make it feel so much more premium.
+- **Advanced State Management**: As soon as I start adding things like User Accounts or an Order History, I'll probably migrate from Context to  Redux Toolkit.
 
 Feel free to poke around my code and check it out!
